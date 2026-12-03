@@ -10,7 +10,7 @@ title: "Xinyuan Huang (黄心远)"
 
 <div class="profile-text">
 
-Hi, I am Xinyuan Huang, a postdoctoral researcher at the [Andlinger Center for Energy and the Environment](https://acee.princeton.edu){target="_blank"} at [Princeton University](https://www.princeton.edu){target="_blank"}.
+Hi, I am Xinyuan Huang <span style="color: #777; font-size: 0.85em;">(he/him)</span>, a postdoctoral researcher at the [Andlinger Center for Energy and the Environment](https://acee.princeton.edu){target="_blank"} at [Princeton University](https://www.princeton.edu){target="_blank"}.
 
 I work on modeling realistic global decarbonization pathways and energy system transitions, with a focus on how regional variations shape investment in low-carbon technologies across countries. I also study how mitigation policies affect air pollution, health burdens, and health inequities under future uncertainties using integrated assessment models.
 
@@ -61,6 +61,8 @@ I received my PhD in [Environmental Engineering](https://www.cee.psu.edu){target
 Outside of work, I enjoy classical music, road trips, and some card games.
 
 I am married to [Ziyao Tian](https://www.ziyaotian.com), a sociologist studying education, inequality, and social stratification.
+
+My name is pronounced [ɕin ɥɛn xwɑŋ] in Mandarin, or approximately “shin-ywen hwahng” in English.
 
 <div class="back-to-top-container">
   <a href="#" class="back-to-top">↑ Top</a>

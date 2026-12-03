@@ -207,6 +207,7 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="beyond-research">Beyond Research</h2>
 <p>Outside of work, I enjoy classical music, road trips, and some card games.</p>
 <p>I am married to <a href="https://www.ziyaotian.com">Ziyao Tian</a>, a sociologist studying education, inequality, and social stratification.</p>
+<p>My name is pronounced [ɕin ɥɛn xwɑŋ] in Mandarin, or approximately “shin-ywen hwahng” in English.</p>
 <div class="back-to-top-container">
 <p><a href="#" class="back-to-top">↑ Top</a></p>
 </div>
@@ -288,7 +289,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/xinyuanh\.net");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
